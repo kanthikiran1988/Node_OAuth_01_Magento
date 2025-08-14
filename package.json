@@ -1,0 +1,25 @@
+{
+  "name": "magento2-oauth-client",
+  "version": "1.0.0",
+  "description": "Node.js/TypeScript client for Magento 2 REST API with OAuth 1.0 authentication",
+  "main": "magento.js",
+  "scripts": {
+    "build": "tsc magento.ts",
+    "start": "node magento.js",
+    "dev": "npm run build && npm run start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["magento", "magento2", "oauth", "api", "rest", "typescript"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "typescript": "^5.9.2"
+  }
+}
